@@ -1,0 +1,7 @@
+{
+  "name": "Snappy's Great Adventure: An AI-Powered Storybook",
+  "description": "An interactive 10-page children's book about a friendly crocodile, featuring AI-generated illustrations and narration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
